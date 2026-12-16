@@ -2,85 +2,85 @@
     {
         "rank": 1,
         "username": "Steel City ",
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
-        "points": 1819
+        "points": 2001
     },
     {
         "rank": 2,
-        "username": "Doctor Doom",
-        "wins": 8,
+        "username": "grace\u2019s boys",
+        "wins": 9,
         "losses": 5,
-        "points": 1815
+        "points": 1876
     },
     {
         "rank": 3,
         "username": "Billdos",
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
-        "points": 1746
+        "points": 1856
     },
     {
         "rank": 4,
-        "username": "grace\u2019s boys",
+        "username": "Doctor Doom",
         "wins": 8,
-        "losses": 5,
-        "points": 1709
+        "losses": 6,
+        "points": 1931
     },
     {
         "rank": 5,
         "username": "Purple Pain",
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
-        "points": 1707
+        "points": 1858
     },
     {
         "rank": 6,
         "username": "Steelers\u2019 5 toilets ",
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
-        "points": 1650
+        "points": 1795
     },
     {
         "rank": 7,
         "username": "Lake America Yacht Club",
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
-        "points": 1551
+        "points": 1684
     },
     {
         "rank": 8,
         "username": "DaejonLove#Chosen1",
         "wins": 6,
-        "losses": 7,
-        "points": 1480
+        "losses": 8,
+        "points": 1592
     },
     {
         "rank": 9,
         "username": "NJBigJim",
         "wins": 5,
-        "losses": 8,
-        "points": 1757
+        "losses": 9,
+        "points": 1888
     },
     {
         "rank": 10,
         "username": "HeroesAmongUs",
         "wins": 5,
-        "losses": 8,
-        "points": 1683
+        "losses": 9,
+        "points": 1793
     },
     {
         "rank": 11,
         "username": "Ousted by the SEC",
         "wins": 5,
-        "losses": 8,
-        "points": 1470
+        "losses": 9,
+        "points": 1594
     },
     {
         "rank": 12,
         "username": "\u2618\ufe0f Blew a 3-1 Lead ",
         "wins": 4,
-        "losses": 9,
-        "points": 1631
+        "losses": 10,
+        "points": 1733
     }
 ]

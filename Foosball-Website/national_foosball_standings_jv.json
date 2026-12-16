@@ -2,85 +2,85 @@
     {
         "rank": 1,
         "username": "Chinatown\u2019s Finest",
-        "wins": 12,
+        "wins": 13,
         "losses": 1,
-        "points": 2145
+        "points": 2302
     },
     {
         "rank": 2,
         "username": "Gibblets n' Gravy",
-        "wins": 9,
+        "wins": 10,
         "losses": 4,
-        "points": 1722
+        "points": 1853
     },
     {
         "rank": 3,
-        "username": "To Infinity And Bijan",
+        "username": "Inglorious Staffords",
         "wins": 9,
-        "losses": 4,
-        "points": 1548
+        "losses": 5,
+        "points": 1866
     },
     {
         "rank": 4,
-        "username": "Inglorious Staffords",
-        "wins": 8,
+        "username": "To Infinity And Bijan",
+        "wins": 9,
         "losses": 5,
-        "points": 1726
+        "points": 1680
     },
     {
         "rank": 5,
-        "username": "BACK2BACK like im Jordan",
-        "wins": 7,
+        "username": "Go nuts for donuts ",
+        "wins": 8,
         "losses": 6,
-        "points": 1800
+        "points": 1846
     },
     {
         "rank": 6,
-        "username": "Go nuts for donuts ",
+        "username": "BACK2BACK like im Jordan",
         "wins": 7,
-        "losses": 6,
-        "points": 1676
+        "losses": 7,
+        "points": 1912
     },
     {
         "rank": 7,
         "username": "CharlotteGray",
-        "wins": 5,
+        "wins": 6,
         "losses": 8,
-        "points": 1545
+        "points": 1716
     },
     {
         "rank": 8,
-        "username": "Team Sports",
+        "username": "LiLiBalls",
         "wins": 5,
-        "losses": 8,
-        "points": 1321
+        "losses": 9,
+        "points": 1576
     },
     {
         "rank": 9,
-        "username": "Go mad for madeleines",
-        "wins": 4,
+        "username": "Team Sports",
+        "wins": 5,
         "losses": 9,
-        "points": 1553
+        "points": 1441
     },
     {
         "rank": 10,
-        "username": "LiLiBalls",
+        "username": "MeredithGrey",
         "wins": 4,
-        "losses": 9,
-        "points": 1454
+        "losses": 10,
+        "points": 1650
     },
     {
         "rank": 11,
         "username": "PureEnergy",
         "wins": 4,
-        "losses": 9,
-        "points": 1434
+        "losses": 10,
+        "points": 1541
     },
     {
         "rank": 12,
         "username": "Give me Donuts Already",
         "wins": 4,
-        "losses": 9,
-        "points": 1381
+        "losses": 10,
+        "points": 1480
     }
 ]
